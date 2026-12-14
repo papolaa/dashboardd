@@ -1,0 +1,18 @@
+.parisienne-regular {
+  font-family: "Parisienne", cursive;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 100px;
+}
+
+#destacado {
+    background-color: rgb(245, 239, 162);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 60px;
+}
+
+.oferta {
+    color: darkred;
+    font-size: 35px;
+    font-weight: bold;
+}

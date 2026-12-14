@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 7 | Paola</title>
+</head>
+
+<body>
+    <!--
+Reserva del viaje
+
+    Destino al que desea viajar (select):
+    Ejemplo: Roma, París, Londres, Berlín.
+
+    Tipo de alojamiento (radio buttons): Hotel, Apartamento, Albergue.
+
+    ¿Viajará con acompañante? (checkbox)
+    Si marca esta opción, debe aparecer un campo adicional para escribir el nombre del acompañante.
+
+Preferencias y comentarios (BLV)
+
+    Color identificativo de su maleta.
+
+    Hora preferida de salida.
+
+    Archivo opcional para subir una autorización de viaje.
+
+    Comentarios o peticiones especiales.
+
+Botones
+
+    Enviar
+
+    Restablecer
+    -->
+    <form action="">
+        <fieldset>
+            <legend>Datos personales</legend>
+
+            <label for="">Nombre completo</label>
+            <input type="text" name="nombre" placeholder="Introduce tu nombre completo..." required><br>
+
+            <label for="">Correo electrónico</label>
+            <input type="email" name="correo" id="" placeholder="Introduce tu correo electrónico..." required><br>
+
+            <label for="">Teléfono de contacto</label>
+            <input type="tel" name="telefono" id="" required placeholder="Introduce tu teléfono"><br>
+
+            <label for=""> Fecha de nacimiento</label>
+            <input type="date" name="fecha" id="" required><br>
+
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Reserva del viaje</legend>
+            <p>Destino del viaje</p>
+
+            <select name="pais">
+
+                <option value="ro">Roma</option>
+                <option value="lo">Londres</option>
+                <option value="pa">París</option>
+                <option value="be">Berlín</option>
+
+            </select>
+
+            <br><br>
+
+            <p>Tipo de alojamiento</p>
+
+            <input type="radio" id="" name="alojamiento" value="hotel">
+            <label for="">Hotel</label>
+
+            <input type="radio" id="" name="alojamiento" value="apartamento">
+            <label for="">Apartamento</label>
+
+            <input type="radio" id="" name="alojamiento" value="albergue">
+            <label for="">Albergue</label>
+
+            <br><br>
+
+            <p>¿Viajará con acompañante?</p>
+
+            <input type="checkbox" id="" name="acompañante" value="si">
+            <label for="">Sí</label>
+
+            <input type="checkbox" id="" name="noacompañante" value="no">
+            <label for="">No</label>
+
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Comentarios y Preferencias</legend>
+            <label for="">Color identificativo de la maleta:</label>
+            <input type="color" name="maleta" placeholder="Introduce el color identificativo..." required><br>
+
+            <label for="">Hora preferida de salida</label>
+            <input type="time" name="hora" id="" required><br>
+
+            <label for="">Archivo opcional para subir una autorización de viaje</label>
+            <input type="file" name="archivo" id="" required placeholder="Introduce tu archivo..."><br>
+
+            <label for="">Comentarios o peticiones especiales</label>
+            <input type="text" name="fecha" id="" required><br>
+
+        </fieldset>
+        <br>
+
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Borrar">
+        
+    </form>
+</body>
+
+</html>

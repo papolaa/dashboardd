@@ -1,0 +1,74 @@
+.climate-crisis {
+  font-family: "Climate Crisis", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-variation-settings:
+  "YEAR" 1979;
+  font-size: 115px;
+  text-align: center;
+  background-color: rgb(30, 30, 70);
+  color: aliceblue;
+  padding: 50px;
+  border-style: dotted;
+  border-color: rgb(240, 218, 98);
+  border-radius: 40px;
+  border-width: 50px;
+}
+
+a :link {
+color: rgb(117, 171, 218);
+text-decoration: none;
+}
+
+a :hover {
+color: orange;
+}
+
+a :visited {
+    color: rgb(118, 91, 143);
+}
+
+body {
+    background-color: rgb(63, 63, 122);
+}
+
+.spi {
+  font-size: 40px;
+  text-align: center;
+  background-color: rgb(134, 49, 49);
+  color: aliceblue;
+  padding: 50px;
+  border-radius: 20px;
+}
+
+.a-spiderman :hover {
+color: rgb(247, 187, 76);
+}
+
+.a-spiderman :visited {
+    color: rgb(150, 134, 165);
+}
+
+.a-spiderman :link{
+    color: rgb(117, 171, 218);
+text-decoration: none;
+}
+
+.ins {
+  font-size: 40px;
+  text-align: center;
+  background-color: rgb(233, 218, 153);
+  color: aliceblue;
+  padding: 50px;
+  border-radius: 20px;
+}
+
+.opp {
+  font-size: 40px;
+  text-align: center;
+  background-color: rgb(203, 221, 154);
+  color: aliceblue;
+  padding: 50px;
+  border-radius: 20px;
+}
+
